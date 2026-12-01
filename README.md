@@ -35,5 +35,5 @@ Full API reference: [src/PhotoFixer.Api/README.md](src/PhotoFixer.Api/README.md)
 
 ## License
 
-MIT - see src/PhotoFixer.Api/LICENSE and src/PhotoFixer.Core/LICENSE. All code
-in this repository is MIT-licensed and free to use, modify and redistribute.
+Fork-and-Use License (permission required to modify) - see src/PhotoFixer.Api/LICENSE and src/PhotoFixer.Core/LICENSE. All code
+in this repository is Fork-and-Use License (permission required to modify)-licensed and free to use, modify and redistribute.
