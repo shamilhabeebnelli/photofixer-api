@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.svg" width="128" alt="photofixer-api logo"></p>
+
 # PhotoFixer API
 
 Backend HTTP API for the PhotoFixer image engine, for developers to download
